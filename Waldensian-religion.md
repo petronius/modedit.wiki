@@ -8,7 +8,7 @@ Waldensian uses the Fervor mechanic from the Reformed religion.
 ```
 country = {
 	advisor_pool = 1
-	female_advisor_chance = 10.0
+	female_advisor_chance = 0.3
 }
 ```
 
