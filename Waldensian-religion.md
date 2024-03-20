@@ -26,4 +26,4 @@ Like conversion to Reformed, countries that convert to Waldensian get the `refor
 
 However, there is no chance of spawning a Center of Reformation for Waldensian.
 
-For testing purposes, converting to Waldensian is currently possible, but this will be changed later once events are added.
+For testing purposes, converting to Waldensian from Catholic is currently possible, but this will be changed later once events are added.
